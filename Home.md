@@ -27,6 +27,8 @@ If you have some images that you don't wish to be processed, maybe you have mult
 * One limitation of DCR regarding PDFs is that it uses the Apache PDFBox library which doesn't supply the same colour profiles as Adobe software, as such you may find some colours aren't quite accurate when using files generated from Adobe ICC profiles. In my experience this has been most noticeable with layered gradients.
 ### Image Job
 You may find it easier if you use something like Photoshop or Illustrator to output a master bitmap image in png/jpg/tif format etc at the highest resolution you need then load the files into DCR and set your output modules and batch process them. The image job works much the same way as the PDF job except you can select multiple images at once to load. Currently you cannot rename the files as they're output as I assume most people will name them appropriately as they create the original files.
+#Settings
+The settings are rather basic, they allow you to choose whether to load an image job and or a PDF job when the UI loads. By default the UI loads with both blank jobs. Settings are saved in a settings.preferences file in the same folder as the jar file, this is created on first run.
 # Possible Future Features
 * Add ability to rename image files
 * Ability to save job presets for specific projects
