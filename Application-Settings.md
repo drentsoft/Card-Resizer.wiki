@@ -1,0 +1,5 @@
+The settings are rather simple, they allow you to choose whether to load an image job and/or a PDF job when the UI loads. By default the UI loads with both blank jobs. Settings are saved in a settings.preferences file in the same folder as the jar file, this is created on first run.
+## Default Directory
+This sets the default working directory so if you have a specific game images folder where you do most of your work you can set it once and not to have to hunt around on future runs.
+## ICC Profile Directory
+If you create images using Adobe products and are creating artwork for your digital game from Adobe created PDFs you may find that the in-built ICC profiles provided by the PDFBox library produce slightly off-colour results. As such you can choose a folder from which you can load your own ICC profiles.
