@@ -29,7 +29,7 @@ If you have some images that you don't wish to be processed, maybe you have mult
 ### Image Job
 You may find it easier if you use something like Photoshop or Illustrator to output a master bitmap image in png/jpg/tif format etc at the highest resolution you need then load the files into DCR and set your output modules and batch process them. The image job works much the same way as the PDF job except you can select multiple images at once to load. Currently you cannot rename the files as they're output as I assume most people will name them appropriately as they create the original files.
 # Possible Future Features
-* Add ability to rename image files
+* <strike>Add ability to rename image files</strike> - available in v0.9.1.0
 * Ability to save job presets for specific projects
 * Ability to choose which bouding box to use in PDF jobs. Currently it uses the default artbox but others may be useful in some scenarios.
 
