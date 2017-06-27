@@ -31,6 +31,6 @@ You may find it easier if you use something like Photoshop or Illustrator to out
 # Possible Future Features
 * <strike>Add ability to rename image files</strike> - available in v0.9.1.0
 * Ability to save job presets for specific projects
-* Ability to choose which bouding box to use in PDF jobs. Currently it uses the default artbox but others may be useful in some scenarios.
+* Ability to choose which bounding box to use in PDF jobs. Currently it uses the default artbox but others may be useful in some scenarios.
 
 I hope you find DCR a useful, time saving experience.
